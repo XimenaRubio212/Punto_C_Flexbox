@@ -1,0 +1,35 @@
+/* Contenedor de la barra de navegación */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    background-color: #D96F32;
+    color: black;
+}
+
+/* Logo */
+.navbar__logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+/* Lista del menú de navegación */
+.navbar__menu {
+    display: flex;
+    gap: 1rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+/* Ítems del menú */
+.navbar__item {
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.navbar__item:hover {
+    color: #00ccff;
+}
+/* style="padding: 2rem;" */
